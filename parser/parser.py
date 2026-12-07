@@ -12,3 +12,11 @@ def parseNumList(filepath: str) -> List[int]:
 
     return lst
 
+def parseString(filepath: str) -> str:
+    with open(filepath, encoding="utf-8") as f:
+        return f.read().rstrip("\r\n")
+
+
+def parseGrid(filepath: str) -> List[str]:
+    with open(filepath, encoding="utf-8") as f:
+        return f.read().splitlines()
